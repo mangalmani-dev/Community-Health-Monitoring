@@ -81,7 +81,7 @@ export function LoginPage() {
                 <Sparkles className="w-3.5 h-3.5 text-teal-600" />
                 Select Portal Access Persona
               </label>
-              <Badge variant="teal" size="sm">Mock Auth Active</Badge>
+              <Badge variant="teal" size="sm"> Auth </Badge>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
